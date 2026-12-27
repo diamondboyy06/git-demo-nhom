@@ -1,4 +1,4 @@
-# Dự án nhóm: Website Giới Thiệu Nhóm 01
+# Website Nhóm 01 — Phiên bản A (Frontend) (đã chỉnh sửa)
 
 Dự án thực hành Git, GitHub và GitLab cho môn học.
 
